@@ -1,5 +1,5 @@
 import unittest
-from calculator import *
+from calcul
 
 class TestCalculator(unittest.TestCase):
     ######### Partner 2

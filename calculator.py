@@ -13,10 +13,7 @@ def add (a,b):
 def subtract (a,b):
     return a-b
 def logarithm (a,b):
-    try:
-        return math.log(b,a)
-    except ValueError:
-        print("Value Error")
+    return math.log(b,a)
 def mul(a, b):
     return a*b
 def div(a, b):
