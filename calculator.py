@@ -1,11 +1,9 @@
-"""
-calculator.py
-- Defines functions used to create a simple calculator
+# https://github.com/JawshS/lab11-JS-ST3.git
+# Partner 1: Sorihya Thessier
+# Partner 2: Joshua Stanford
 
-One function per operation, in order.
-"""
+
 import math
-
 
 # First example
 def add (a,b):
